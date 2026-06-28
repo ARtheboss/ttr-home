@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Time Trial Racing</title>
+    <link rel="icon" href="img/icon128.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="header-content">
+        <img src="img/icon128.png" alt="Time Trial Racing icon">
+        <div class="header-text">
+            <h1>Time Trial Racing</h1>
+            <h3>A simple popup 2D racing game</h3>
+        </div>
+    </div>
+</div>
+
+<div class="home-menu">
+    <div class="nav">
+        <div class="nav-item selected" data-section="about">About</div>
+        <div class="nav-item" data-section="login">Login</div>
+        <div class="nav-item" data-section="leaderboard">Leaderboard</div>
+        <div class="nav-item" data-section="change-log">Change Log</div>
+        <div class="nav-item" data-section="contact">Contact</div>
+        <a target="_blank" href="https://chrome.google.com/webstore/detail/time-trial-racing/phfhalhmobjblhoajagaeodhofnopcbm?hl=en">
+            <img src="img/chrome-download.png" alt="Add to Chrome">
+        </a>
+    </div>
+
+    <div class="content">
+
+        <!-- About -->
+        <div class="content-section active" id="section-about">
+            Set personal bests around tracks with your favorite cars!<br><br>
+            Time Trial Racing is a simple yet addictive pop-up racing game designed to provide a quick burst of fun when you are bored.<br><br>
+            The goal of this game is simple: To set blistering lap times around eight different tracks (including Spa-Francorchamps and the Eboladrome)!
+            You can compete against the personal best ghosts that the game automatically saves for you, or against the top times on the global leaderboard.
+            <br><br>
+            <b>About The_Creator</b><br>
+            I'm one guy who first published this game in high school in 2019 as a passion project. I've worked on it for fun ever since.<br><br>
+            Feel free to contact me with any suggestions, feedback, or questions at webstoreadvr@gmail.com!<br><br>
+            Thank you so much for playing!
+        </div>
+
+        <!-- Login -->
+        <div class="content-section" id="section-login">
+            <!-- rendered by main.js -->
+        </div>
+
+        <!-- Leaderboard -->
+        <div class="content-section" id="section-leaderboard">
+            <div class="leaderboard-controls">
+                <div>
+                    <label for="lb-track">Track</label>
+                    <select id="lb-track"></select>
+                </div>
+                <div>
+                    <label for="lb-model">Car</label>
+                    <select id="lb-model"></select>
+                </div>
+                <button class="btn" id="lb-load-btn">Load</button>
+            </div>
+            <div id="lb-table-wrap"></div>
+            <div class="lb-status" id="lb-status">Select a track and car, then press Load.</div>
+        </div>
+
+        <!-- Change Log -->
+        <div class="content-section" id="section-change-log">
+            v7.0.0:<br>
+             - UI improvements<br>
+             - Significant performance improvements<br>
+             - User account system, reset of leaderboards<br><br>
+            v6.3.2.0:<br>
+             - Fixed drone mode<br>
+             - Fixed username bug<br><br>
+            v6.3.1.2:<br>
+             - Fixed lap validation error<br><br>
+            v6.1.0.1:<br>
+             - Bug fixes<br><br>
+            v6.2.0.0:<br>
+             - Added Spa!<br>
+             - Fixed circuit rendering to make it more efficient<br><br>
+            v6.2.0.2:<br>
+             - Fixed leaderboard<br><br>
+            v6.3.0.6:<br>
+             - New car added<br>
+             - Car balance fixes<br><br>
+            v6.3.1.0:<br>
+             - Best ghost bug fix<br>
+             - Added checks for validating laps<br><br>
+            v6.3.1.1:<br>
+             - Fixed ghost flickering<br><br>
+            v6.1.0.0:<br>
+             - After the leaderboard of the last version broke, I've fixed it<br>
+             - Added banners on some of the track for realism<br><br>
+            v6.0.3.0:<br>
+             - Created global ranking system for all users<br>
+             - Bug fixes<br><br>
+            v6.0.2.0:<br>
+             - Much easier to distinguish between when you are offline and online, more reliable leaderboard connection mechanics<br><br>
+            v6.0.1.0:<br>
+             - More friendly for new users<br><br>
+            v6.0.0.0:<br>
+             - You can compete with others around the world with an online leaderboard<br>
+             - Make your own username<br>
+             - Checkpoint 2 to make sure you aren't cheating<br><br>
+            v5.0.1.3:<br>
+             - Traction control physics fixes<br><br>
+            v5.0.1.2:<br>
+             - Bug fixes<br><br>
+            v5.0.1.0:<br>
+             - Updated UI<br><br>
+            v5.0.0.0:<br>
+             - Much better and more accurate physics that embody real life better<br>
+             - Finally made a proper pause menu!<br>
+             - Added smoke along with skid marks<br>
+             - Redesigned off-road grip sensors and implementation<br><br>
+            v3.0.0:<br>
+             - Major improvements in code cleanness and efficiency<br>
+             - Added new track: Eboladrome! It is the Grand Tour test track, and aimed at being realistic<br><br>
+            v2.1.0:<br>
+            - To finish of major changes for version 2, added a one mile drag strip!<br>
+            - Totally redesigned lap system for drag strip that works incredibly well (including starting lights and false starts!)<br>
+            - Performance and storage improvements<br><br>
+            v2.0.0:<br>
+            - Added one new track and one new car! Enjoy!<br><br>
+            v1.4.0:<br>
+             - Added drone mode<br>
+             - Fixed starting position of cars<br><br>
+            v1.3.0:<br>
+             - You can now change which model's best ghost you are seeing or turn it off in settings<br><br>
+        </div>
+
+        <!-- Contact -->
+        <div class="content-section" id="section-contact">
+            Please email me with any suggestions, feedback, or questions at webstoreadvr@gmail.com!<br><br>
+            I'll try to respond as soon as possible.
+        </div>
+
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
